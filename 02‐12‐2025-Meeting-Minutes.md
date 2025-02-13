@@ -33,12 +33,12 @@
 ## 🎯 **Action Items**
 | Tasks | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
-| Implement Profile | Hamidat | Next meeting | [Not Started/In Progress/Completed] |
-| Mood Following and Sharing| Salim | Next meeting | [Not Started/In Progress/Completed] |
-| Mood History| Arden | Next meeting | [Not Started/In Progress/Completed] |
-| GeoLocation | Ogua | Next meeting | [Not Started/In Progress/Completed] |
-| Other Details| Hamidat | Next meeting | [Not Started/In Progress/Completed] |
-| Complete Mood Subtasks | Shahab | Next meeting | [Not Started/In Progress/Completed] |
+| Implement Profile (detailed task list below) | Hamidat | Next meeting | [Not Started/In Progress/Completed] |
+| Mood Following and Sharing (detailed task list below)| Salim | Next meeting | [Not Started/In Progress/Completed] |
+| Mood History (detailed task list below)| Arden | Next meeting | [Not Started/In Progress/Completed] |
+| GeoLocation (detailed task list below)| Ogua | Next meeting | [Not Started/In Progress/Completed] |
+| Other Details (detailed task list below)| Hamidat | Next meeting | [Not Started/In Progress/Completed] |
+| Complete Mood Subtasks (detailed task list below) | Shahab | Next meeting | [Not Started/In Progress/Completed] |
 
 
 
