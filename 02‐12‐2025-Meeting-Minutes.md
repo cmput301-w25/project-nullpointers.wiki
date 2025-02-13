@@ -31,7 +31,7 @@
 ---
 
 ## 🎯 **Action Items**
-| Feature Owner | Assigned To | Due Date | Status |
+| Tasks | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
 | Implement Profile | Hamidat | Next meeting | [Not Started/In Progress/Completed] |
 | Mood Following and Sharing| Salim | Next meeting | [Not Started/In Progress/Completed] |
