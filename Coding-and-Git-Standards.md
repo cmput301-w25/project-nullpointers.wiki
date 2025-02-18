@@ -146,3 +146,59 @@ git checkout -b feature/user-login
 - Verify **no hardcoded values** and proper use of constants.
 
 ---
+
+### Step-by-Step: Merging a Feature Branch into `main`
+
+Once you've completed your task on a feature branch, follow these steps to properly merge it into `main` while keeping all branches intact.  
+
+#### **1. Ensure You Are Up to Date**  
+Before merging, make sure your branch has the latest changes from `develop`:  
+```sh
+git checkout develop
+git pull origin develop
+```
+Then, switch back to your feature branch:  
+```sh
+git checkout feature/[feature-name]
+git merge develop
+```
+Resolve any conflicts if they arise.
+
+#### **2. Commit and Push Your Final Changes**  
+Make sure your commits are linked to the relevant issue(s) (issue tracking). Use:  
+```sh
+git commit -m "feat: Implemented feature X, resolves #123"
+git push origin feature/[feature-name]
+```
+
+#### **3. Open a Pull Request (PR) to `develop`**  
+- Go to your repository on GitHub.  
+- Open a PR from `feature/[feature-name]` → `develop`.  
+- Request at least **one peer review**.  
+- Address any requested changes.  
+
+#### **4. Merge into `develop`**  
+Once approved, merge your PR into `develop` using **squash and merge** (if required).  
+```sh
+git checkout develop
+git pull origin develop
+git merge --no-ff feature/[feature-name]
+git push origin develop
+```
+
+#### **5. Open a Pull Request (PR) to `main`**  
+After integration testing is complete in `develop`, create a new PR from `develop` → `main`.  
+- Ensure **all tests pass**.  
+- Get **final approval** before merging.  
+
+#### **6. Merge `develop` into `main`**  
+```sh
+git checkout main
+git pull origin main
+git merge --no-ff develop
+git push origin main
+```
+
+#### **7. Keep Feature Branch (for Future Work)**  
+ **do not delete the branch**.  
+- Otherwise, consider archiving it by renaming it (e.g., `archive/feature-name`).  
