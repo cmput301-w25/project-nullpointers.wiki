@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 **Date:** Thursday, 02-13-2025
-**Time:** 9:00AM - TODO
+**Time:** 9:00AM - 2:00PM
 **Location/Platform:** Online
 **Person taking minutes:** Hamidat
 ---
@@ -19,11 +19,15 @@
 
 ## 📌 **Agenda**
 * Work on assigned tasks
+* Created feature branches
+* Each working on assigned subtasks
+* Discussed code and implementations on Google Meets
 
 ---
 
 
 ## ✅ **Decisions Made**
+* Meeting again tmw for a sync work session
 
 ---
 
