@@ -2,8 +2,8 @@
 ## 1. Java Coding Standards
 
 ### 1.1 General Conventions
-- Use **CamelCase** for class names (e.g., `UserProfile`).
-- Use **camelCase** for variables and method names (e.g., `userList`, `fetchUserData()`).
+- Use **CamelCase** (with the first letter capitalized) for class names (e.g., `UserProfile`).
+- Use **camelCase** (with the first letter in lowercase)for variables and method names (e.g., `userList`, `fetchUserData()`).
 - Use **UPPER_CASE_SNAKE_CASE** for constants (e.g., `MAX_RETRY_COUNT`).
 - Keep lines **under 100 characters** whenever possible.
 - **Avoid magic numbers**; use constants instead.
