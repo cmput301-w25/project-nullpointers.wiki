@@ -1,0 +1,154 @@
+
+## 1. Java Coding Standards
+
+### 1.1 General Conventions
+- Use **CamelCase** for class names (e.g., `UserProfile`).
+- Use **camelCase** for variables and method names (e.g., `userList`, `fetchUserData()`).
+- Use **UPPER_CASE_SNAKE_CASE** for constants (e.g., `MAX_RETRY_COUNT`).
+- Indentation: Use **4 spaces per indentation level**, no tabs.
+- Keep lines **under 100 characters** whenever possible.
+- **Avoid magic numbers**; use constants instead.
+- Use `final` for variables that should not change.
+
+### 1.2 Naming Conventions
+- **Class Names**: Nouns in `PascalCase` (e.g., `OrderManager`).
+- **Method Names**: Verbs in `camelCase` (e.g., `calculateTotalPrice()`).
+- **Variable Names**: Descriptive, in `camelCase` (e.g., `userEmail`).
+- **Boolean Variables**: Should sound like yes/no questions (e.g., `isUserLoggedIn`).
+- **Interfaces**: Name should end with `able` or start with `I` (e.g., `Serializable`, `IUserDao`).
+- **Constants**: Use `UPPER_CASE_SNAKE_CASE` (e.g., `MAX_LOGIN_ATTEMPTS`).
+- **Enums**: Use `PascalCase` for names and constants (e.g., `UserType.ADMIN`).
+
+### 1.3 Java File Structure
+```java
+// 1. Package Declaration
+package com.example.app;
+
+// 2. Imports (Alphabetically Sorted)
+import java.util.List;
+import java.util.Map;
+
+// 3. Class Definition
+/**
+ * Represents a user in the system.
+ * This class manages user-related operations.
+ */
+public class User {
+    // 4. Constants
+    private static final int MAX_LOGIN_ATTEMPTS = 5;
+
+    // 5. Instance Variables
+    private String username;
+    private String email;
+
+    // 6. Constructors
+    public User(String username, String email) {
+        this.username = username;
+        this.email = email;
+    }
+
+    // 7. Getters & Setters
+    public String getUsername() {
+        return username;
+    }
+
+    public void setUsername(String username) {
+        this.username = username;
+    }
+
+    // 8. Business Logic Methods
+    public void resetPassword() {
+        System.out.println("Password reset link sent to " + email);
+    }
+}
+```
+
+## 2. Javadoc Standards
+
+### 2.1 General Rules
+- Every **public class**, **method**, and **field** must have Javadoc comments.
+- Use `@param`, `@return`, and `@throws` where necessary.
+- Describe methods clearly, including side effects.
+- Keep comments **concise but descriptive**.
+
+### 2.2 Javadoc Example
+```java
+/**
+ * Fetches the user by their unique ID.
+ *
+ * @param userId The unique identifier of the user.
+ * @return The user object if found, otherwise null.
+ * @throws IllegalArgumentException If the userId is null.
+ */
+public User getUserById(String userId) {
+    if (userId == null) {
+        throw new IllegalArgumentException("User ID cannot be null");
+    }
+    return userRepository.findUserById(userId);
+}
+```
+
+## 3. Git Commit & Branching Rules
+
+### 3.1 Commit Message Guidelines
+Follow this format:
+```
+[type]: [Short Summary]
+
+[Optional Detailed Explanation]
+
+[Issue Reference]
+```
+Example:
+```
+feat: Implement user authentication
+
+- Added JWT-based authentication
+- Implemented login/logout functionality
+
+Closes #12
+```
+
+### 3.2 Commit Types
+| Type      | Description |
+|-----------|------------|
+| feat      | A new feature |
+| fix       | A bug fix |
+| docs      | Documentation changes |
+| style     | Code formatting, no logic changes |
+| refactor  | Code refactoring without changing functionality |
+| perf      | Performance improvements |
+| test      | Adding or modifying tests |
+| chore     | Minor changes, dependencies, scripts |
+
+### 3.3 Branching Strategy
+#### Main Branches
+- `main` - Production-ready code only.
+- `develop` - Integration branch for features before merging into `main`.
+
+#### Feature Branches
+- **Feature branches:** `feature/[feature-name]`
+- **Bugfix branches:** `fix/[bug-description]`
+- **Hotfix branches:** `hotfix/[urgent-fix]`
+- **Release branches:** `release/[version-number]`
+
+Example:
+```
+git checkout -b feature/user-login
+```
+
+### 3.4 Pull Request Guidelines
+- Always **create a new branch** for each feature or bugfix.
+- **Do not commit directly to `main` or `develop`**.
+- **Ensure all tests pass** before submitting a PR.
+- Get at least **one peer review** before merging.
+- **Squash and merge** commits if there are too many small commits.
+
+## 4. Code Review Process
+- Review at least **one other team member's code per week**.
+- Use **constructive feedback** and suggest improvements.
+- Check for **code readability, efficiency, and maintainability**.
+- Ensure **proper error handling and logging**.
+- Verify **no hardcoded values** and proper use of constants.
+
+---
