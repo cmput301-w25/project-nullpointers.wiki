@@ -147,7 +147,7 @@ git checkout -b feature/user-login
 
 ---
 
-### Step-by-Step: Merging a Feature Branch into `main`
+### Step-by-Step: Merging a Feature Branch into `develop` then `main`
 
 Once you've completed your task on a feature branch, follow these steps to properly merge it into `main` while keeping all branches intact.  
 
