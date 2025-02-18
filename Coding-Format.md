@@ -5,7 +5,6 @@
 - Use **CamelCase** for class names (e.g., `UserProfile`).
 - Use **camelCase** for variables and method names (e.g., `userList`, `fetchUserData()`).
 - Use **UPPER_CASE_SNAKE_CASE** for constants (e.g., `MAX_RETRY_COUNT`).
-- Indentation: Use **4 spaces per indentation level**, no tabs.
 - Keep lines **under 100 characters** whenever possible.
 - **Avoid magic numbers**; use constants instead.
 - Use `final` for variables that should not change.
@@ -128,9 +127,7 @@ Closes #12
 
 #### Feature Branches
 - **Feature branches:** `feature/[feature-name]`
-- **Bugfix branches:** `fix/[bug-description]`
-- **Hotfix branches:** `hotfix/[urgent-fix]`
-- **Release branches:** `release/[version-number]`
+- Please pull and push so we don't have duplicates.
 
 Example:
 ```
@@ -138,15 +135,12 @@ git checkout -b feature/user-login
 ```
 
 ### 3.4 Pull Request Guidelines
-- Always **create a new branch** for each feature or bugfix.
+- Always **create a new branch** for each feature.
 - **Do not commit directly to `main` or `develop`**.
-- **Ensure all tests pass** before submitting a PR.
+- Before committing a PR: write tests. **Ensure all tests pass** before submitting a PR.
 - Get at least **one peer review** before merging.
-- **Squash and merge** commits if there are too many small commits.
 
 ## 4. Code Review Process
-- Review at least **one other team member's code per week**.
-- Use **constructive feedback** and suggest improvements.
 - Check for **code readability, efficiency, and maintainability**.
 - Ensure **proper error handling and logging**.
 - Verify **no hardcoded values** and proper use of constants.
