@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-**Date:** Thursday, 02-13-2025
+**Date:** Thursday, 02-18-2025
 **Time:** 9:00AM - 2:00PM
 **Location/Platform:** Online
 **Person taking minutes:** Hamidat
