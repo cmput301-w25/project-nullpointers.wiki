@@ -235,23 +235,6 @@ CheckBox | cb_ | cb_terms_accepted, cb_enable_sync
 RadioButton | rb_ | rb_male, rb_female
 ProgressBar | pb_ | pb_loading, pb_download_progress
 
-
-<h4><strong>5.3 Example Usage in XML</strong></h4>
-<pre><code class="language-xml">&lt;Button
-    android:id="@+id/btn_submit"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:text="Submit"/&gt;
-
-&lt;TextView
-    android:id="@+id/tv_welcome_message"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:text="Welcome to the app!"/&gt;
-
-</code>
-
-
 --- 
 Summary:
 ✅ Java Coding Standards Checklist
