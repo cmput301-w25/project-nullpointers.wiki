@@ -250,3 +250,50 @@ ProgressBar | pb_ | pb_loading, pb_download_progress
     android:text="Welcome to the app!"/&gt;
 
 </code>
+
+
+--- 
+Summary:
+✅ Java Coding Standards Checklist
+1. General Conventions
+✔️ Use PascalCase for class names (e.g., UserProfile).
+✔️ Use camelCase for variables and method names (e.g., userList, fetchUserData()).
+✔️ Use UPPER_CASE_SNAKE_CASE for constants (e.g., MAX_RETRY_COUNT).
+✔️ Keep lines under 100 characters whenever possible.
+✔️ Avoid magic numbers; use constants instead.
+✔️ Use final for variables that should not change.
+
+2. Naming Conventions
+✔️ Class names are nouns (e.g., OrderManager).
+✔️ Method names are verbs (e.g., calculateTotalPrice()).
+✔️ Boolean variables are questions (e.g., isUserLoggedIn).
+✔️ Interface names end with able or start with I (e.g., Serializable, IUserDao).
+✔️ Enum names and constants follow PascalCase (e.g., UserType.ADMIN).
+
+3. Java File Structure
+✔️ Package declaration at the top.
+✔️ Javadoc comments for every public class, method, and field.
+✔️ Class members follow a structured order
+
+4. Javadoc Documentation
+✔️ Every public class, method, and field has Javadoc comments.
+✔️ Use @param, @return, and @throws where necessary.
+✔️ Comments are concise and meaningful.
+
+5. Git Commit & Branching
+✔️ Follow the commit message format: [type]: [Short Summary].
+✔️ Use feature branches: feature/[feature-name].
+✔️ Never commit directly to main or develop. Merge develop into your branch first, resolve all conflicts there, and then make a PR into develop.
+✔️ Get at least one peer review before merging.
+✔️ Ensure all tests pass before submitting a pull request.
+
+6. Code Review Process
+✔️ Code is readable, efficient, and maintainable.
+✔️ No hardcoded values (use constants).
+✔️ Proper error handling and logging is in place.
+
+7. XML Naming Conventions
+✔️ Use snake_case for XML resource IDs (e.g., btn_submit, tv_welcome_message).
+✔️ Use proper prefixes based on component type (e.g., btn_, tv_, et_).
+✔️ Layouts follow a structured hierarchy for readability.
+
