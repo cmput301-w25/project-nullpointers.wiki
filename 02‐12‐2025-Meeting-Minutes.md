@@ -50,7 +50,7 @@ Hamidat:
 * Design a UI for profile setup during registration. #102 ✅
 * Save the uploaded photograph along with the associated mood event. #101
 * Provide a preview of the uploaded photograph before saving #100
-* Ensure that the filtered list retains reverse chronological order. #59
+* Create the navBar with a working NavGraph 
 
 
 Arden
