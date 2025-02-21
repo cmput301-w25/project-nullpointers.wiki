@@ -45,10 +45,9 @@
 Subtask Assignments:
 
 Hamidat:
-* Create a user profile model with a username field. #104
-* Create a user profile model with a username field. #104
-* Implement username uniqueness validation in the database. #103
-* Design a UI for profile setup during registration. #102
+* Create a user profile model with a username field. #104 ✅
+* Implement username uniqueness validation in the database. #103 
+* Design a UI for profile setup during registration. #102 ✅
 * Save the uploaded photograph along with the associated mood event. #101
 * Provide a preview of the uploaded photograph before saving #100
 * Ensure that the filtered list retains reverse chronological order. #59
