@@ -202,3 +202,48 @@ git push origin main
 #### **7. Keep Feature Branch (for Future Work)**  
  **do not delete the branch**.  
 - Otherwise, consider archiving it by renaming it (e.g., `archive/feature-name`).  
+
+---
+5. XML Naming Conventions
+<p>To maintain <strong>consistency and readability</strong>, all XML resource IDs should follow a structured naming pattern.</p>
+<h4><strong>5.1 General Rules</strong></h4>
+<ul>
+<li><strong>Use lowercase with underscores (<code inline="">snake_case</code>)</strong> for XML IDs.</li>
+<li><strong>Prefix each ID with a descriptive abbreviation</strong> based on the component type.</li>
+<li><strong>Use meaningful names</strong> that describe the purpose of the element.</li>
+</ul>
+<h4><strong>5.2 Prefix Naming Standards</strong></h4>
+
+Component Type | Prefix Example | Description
+-- | -- | --
+Button | btn_ | btn_submit, btn_login
+TextView | tv_ | tv_username, tv_welcome_message
+EditText | et_ | et_password, et_search_query
+ImageView | iv_ | iv_profile_pic, iv_home_icon
+RecyclerView | rv_ | rv_mood_list, rv_notifications
+CardView | cv_ | cv_mood_event, cv_user_profile
+LinearLayout | ll_ | ll_buttons_group, ll_profile_container
+ConstraintLayout | cl_ | cl_main_container, cl_toolbar
+RelativeLayout | rl_ | rl_user_info_section, rl_popup_window
+FrameLayout | fl_ | fl_fragment_container, fl_bottom_sheet
+ScrollView | sv_ | sv_settings, sv_terms_conditions
+Switch | switch_ | switch_dark_mode, switch_notifications
+CheckBox | cb_ | cb_terms_accepted, cb_enable_sync
+RadioButton | rb_ | rb_male, rb_female
+ProgressBar | pb_ | pb_loading, pb_download_progress
+
+
+<h4><strong>5.3 Example Usage in XML</strong></h4>
+<pre><code class="language-xml">&lt;Button
+    android:id="@+id/btn_submit"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Submit"/&gt;
+
+&lt;TextView
+    android:id="@+id/tv_welcome_message"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Welcome to the app!"/&gt;
+
+</code>
