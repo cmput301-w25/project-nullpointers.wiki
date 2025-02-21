@@ -27,10 +27,13 @@ package com.example.app;
 import java.util.List;
 import java.util.Map;
 
-// 3. Class Definition
+// 3. Class Definition (Javadoc style)
 /**
- * Represents a user in the system.
- * This class manages user-related operations.
+ * Fetches the user by their unique ID.
+ *
+ * @param userId The unique identifier of the user.
+ * @return The user object if found, otherwise null.
+ * @throws IllegalArgumentException If the userId is null.
  */
 public class User {
     // 4. Constants
