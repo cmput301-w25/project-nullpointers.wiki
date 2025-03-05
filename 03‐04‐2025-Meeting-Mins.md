@@ -46,7 +46,7 @@
 | Task                                           | Assigned To | Due Date      | Status  |
 |------------------------------------------------|------------|--------------|---------|
 | Remove manual `Add Mood` and `Time` selection | Shahab     | Weekend      | ⏳ In Progress |
-| Update UML diagrams                           | New Member       | Wednesday    | 🔜 Pending |
+| UML Diagrams  + Following Feat                         | New Member       | Wednesday    | 🔜 Pending |
 | Update UI mockups & PR reviews                | Hamidat    | Wednesday    | 🔜 Pending |
 | Update Geolocation integration with Firebase  | Ogua       | Weekend      | ⏳ In Progress |
 | Onboard new team member                       | Salim      | ASAP         | 🔜 Pending |
@@ -54,5 +54,3 @@
 | Database testing                  | Arden   | Weekend      | 🔜 Pending |
 
 ---
-
-Let me know if you need any modifications! 🚀
