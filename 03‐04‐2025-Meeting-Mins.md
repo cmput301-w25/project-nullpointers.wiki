@@ -34,6 +34,7 @@
 **Questions for TA:**
 * Database design on the moods and users collections. How should we structure the mood?
 * Following collection for the users. Where do we store this?
+* How does he want to see a follow request?
 
 ---
 
