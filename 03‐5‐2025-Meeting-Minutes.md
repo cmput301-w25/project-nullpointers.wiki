@@ -41,7 +41,7 @@
 3. **Follow requests:** What format does the TA prefer for handling follow requests?
 
 *  Follow a mood event: If you a follow a mood, if it changes, give the user a notification, or put the change in their feed (as like a "somebody changed something" post.
-* Should set up CI/CD for testing. 
+* Should set up CI/CD for testing.  On PR on Push should be when CI/CD
 
 
 ---
