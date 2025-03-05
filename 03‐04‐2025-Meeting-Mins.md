@@ -7,42 +7,52 @@
 ---
 
 ## 📝 **Attendance**
-| Name           | Present (✅/❌) | Notes |
-|---------------|---------------|-------|
-| Hamidat        | ✅        | N/A |
-| Salim        | ✅         | N/A |
-| Arden        | ✅       | N/A |
-| Shahab        | ✅        | N/A |
-| Ogua        | ❌         | N/A |
+| Name     | Present (✅/❌) | Notes |
+|----------|---------------|-------|
+| Hamidat  | ✅           | N/A   |
+| Salim    | ✅           | N/A   |
+| Arden    | ✅           | N/A   |
+| Shahab   | ✅           | N/A   |
+| Ogua     | ❌           | N/A   |
 
 ---
 
 ## 📌 **Agenda**
-* Assign project part 3 tasks for each
-* Salim added homepage functionality to dev
-* Shahab is updating the the UI stuff 
+* Assign project part 3 tasks for each member
+* Salim added homepage functionality to `dev`
+* Shahab is updating the UI components 
+
 ---
 
 ## ✅ **Decisions Made**
-* Tmw at the Wednesday meeting we will update the UML and UI mockups
-* Over the weekend everyone needs to spam testing so we can merge to main
-* We are removing the add mood and time manual stuff from the AddMood. Replace it with the add mood emotion string (Shahab)
-* We are getting a new team member, Salim's friend. Salim is responsible for onboarding him.
-* Hes on UML diagram and implementing following
-* Hamidat does UI mockup updated
+* Tomorrow (Wednesday meeting), we will update the UML and UI mockups
+* Over the weekend, everyone needs to focus on testing so we can merge to `main`
+* Removing the manual `Add Mood` and `Time` selection in `AddMood`. Instead, it will use the `add mood emotion string` (Assigned to Shahab)
+* A new team member (Salim's friend) will be onboarded, and Salim is responsible for this process
+* The new team member is working on UML diagrams and implementing the following feature
+* Hamidat is responsible for updating the UI mockups and handling PR reviews
+* Ogua needs to update the Geolocation integration to properly sync with Firebase DB
 
-**Questions for TA:**
-* Database design on the moods and users collections. How should we structure the mood?
-* Following collection for the users. Where do we store this?
-* How does he want to see a follow request?
+---
+
+## ❓ **Questions for TA**
+1. **Database design:** How should we structure the moods and users collections?
+2. **Following collection:** Where do we store the follow relationships for users?
+3. **Follow requests:** What format does the TA prefer for handling follow requests?
 
 ---
 
 ## 🎯 **Action Items**
-| Task | Assigned To | Due Date | Status |
-|------|------------|----------|--------|
-| N/A |  N/A |  N/A |  N/A |
-
+| Task                                           | Assigned To | Due Date      | Status  |
+|------------------------------------------------|------------|--------------|---------|
+| Remove manual `Add Mood` and `Time` selection | Shahab     | Weekend      | ⏳ In Progress |
+| Update UML diagrams                           | New Member       | Wednesday    | 🔜 Pending |
+| Update UI mockups & PR reviews                | Hamidat    | Wednesday    | 🔜 Pending |
+| Update Geolocation integration with Firebase  | Ogua       | Weekend      | ⏳ In Progress |
+| Onboard new team member                       | Salim      | ASAP         | 🔜 Pending |
+| Conduct thorough testing                      | Everyone   | Weekend      | 🔜 Pending |
+| Database testing                  | Arden   | Weekend      | 🔜 Pending |
 
 ---
 
+Let me know if you need any modifications! 🚀
