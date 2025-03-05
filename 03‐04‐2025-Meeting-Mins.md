@@ -19,12 +19,21 @@
 
 ## 📌 **Agenda**
 * Assign project part 3 tasks for each
-
-
+* Salim added homepage functionality to dev
+* Shahab is updating the the UI stuff 
 ---
 
 ## ✅ **Decisions Made**
 * Tmw at the Wednesday meeting we will update the UML and UI mockups
+* Over the weekend everyone needs to spam testing so we can merge to main
+* We are removing the add mood and time manual stuff from the AddMood. Replace it with the add mood emotion string (Shahab)
+* We are getting a new team member, Salim's friend. Salim is responsible for onboarding him.
+* Hes on UML diagram and implementing following
+* Hamidat does UI mockup updated
+
+**Questions for TA:**
+* Database design on the moods and users collections. How should we structure the mood?
+* Following collection for the users. Where do we store this?
 
 ---
 
@@ -32,6 +41,7 @@
 | Task | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
 | N/A |  N/A |  N/A |  N/A |
+
 
 ---
 
