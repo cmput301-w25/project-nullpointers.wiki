@@ -49,7 +49,7 @@
 | UML Diagrams  + Following Feat                         | New Member       | Wednesday    | 🔜 Pending |
 | Update UI mockups & PR reviews                | Hamidat    | Wednesday    | 🔜 Pending |
 | Update Geolocation integration with Firebase  | Ogua       | Weekend      | ⏳ In Progress |
-| Onboard new team member and implement following with new members                       | Salim      | ASAP         | 🔜 Pending |
+| Onboard new team member and implement following                       | Salim      | ASAP         | 🔜 Pending |
 | Conduct thorough testing                      | Everyone   | Weekend      | 🔜 Pending |
 | Database testing                  | Arden   | Weekend      | 🔜 Pending |
 
