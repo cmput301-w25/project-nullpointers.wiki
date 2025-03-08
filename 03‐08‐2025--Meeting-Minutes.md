@@ -25,6 +25,8 @@
 * Need to Update Figma UI mockups 
 * Everyone email Tang back
 
+| Person                                           | Task For Today  |
+|------------------------------------------------|-----------|
 | Hamidat  | Add tests for profile, create UML class cards, update Figma UI Mockups |
 | Salim    | Add tests to the follow requests sending/acceptance/denial. |
 | Arden    | Backend logic of Add moods so that they're using the mood class. Add tests |
