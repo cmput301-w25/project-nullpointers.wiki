@@ -23,6 +23,7 @@
 * Need to merge to main
 * Need UML class cards
 * Need to Update Figma UI mockups 
+* Everyone email Tang back
 
 | Hamidat  | Add tests for profile, create UML class cards, update Figma UI Mockups |
 | Salim    | Add tests to the follow requests sending/acceptance/denial. |
