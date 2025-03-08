@@ -18,7 +18,7 @@
 ---
 
 ## 📌 **Agenda**
-* We need tests
+* We need tests (JUnit for unit testing, Espresso for UI testing)
 * Develop needs to have everyones work up to now
 * Need to merge to main
 * Need UML class cards
