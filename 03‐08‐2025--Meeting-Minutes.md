@@ -24,6 +24,16 @@
 * Need UML class cards
 * Need to Update Figma UI mockups 
 
+| Hamidat  | Add tests for profile, create UML class cards, update Figma UI Mockups |
+| Salim    | Add tests to the follow requests sending/acceptance/denial. |
+| Arden    | Backend logic of Add moods so that they're using the mood class. Add tests |
+| Shahab   | Splash screen for the app. Add intent testing for UI - lab 7 style |
+| Ogua     | Add MapUI to add images. Add tests for the map logic. Get the map working on develop. |
+
+**Requirements**
+Test Cases:
+Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
+
 ---
 
 ## ✅ **Decisions Made**
