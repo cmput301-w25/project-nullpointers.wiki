@@ -50,14 +50,9 @@ Write runnable tests for your model and control classes. Provide intent tests fo
 ---
 
 ## 🎯 **Action Items**
-| Task                                           | Assigned To | Due Date      | Status  |
-|------------------------------------------------|------------|--------------|---------|
-| Remove manual `Add Mood` and `Time` selection | Shahab     | Weekend      | ⏳ In Progress |
-| UML Diagrams  + Following Feat                         | New Member       | Wednesday    | 🔜 Pending |
-| Update UI mockups & PR reviews                | Hamidat    | Wednesday    | 🔜 Pending |
-| Update Geolocation integration with Firebase  | Ogua       | Weekend      | ⏳ In Progress |
-| Onboard new team member and implement following                       | Salim      | ASAP         | 🔜 Pending |
-| Conduct thorough testing                      | Everyone   | Weekend      | 🔜 Pending |
-| Database testing                  | Arden   | Weekend      | 🔜 Pending |
+| Task | Assigned To | Due Date | Status |
+|------|------------|----------|--------|
+| [Task 1] | [Person] | Next meeting | [Not Started/In Progress/Completed] |
+| [Task 2] | [Person] | Next meeting | [Not Started/In Progress/Completed] |
 
 ---
