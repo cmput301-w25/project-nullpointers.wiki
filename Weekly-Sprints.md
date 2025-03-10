@@ -20,7 +20,7 @@ For more specifics for each week, please refer to our meeting mins on the side (
   - Write tests for follow request functionality.  
 
 - **Arden:**  
-  - Improve backend logic for mood events and do database testing.  
+  - Improve backend logic for adding mood events and do database testing.  
 
 - **Shahab:**  
   - Create the splash screen and write UI intent tests.  
