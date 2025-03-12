@@ -36,7 +36,7 @@
 
 ---
 
-## 🎯 **Action Items By Next Meeting (Saturday) **
+## 🎯 Action Items By Next Meeting (Saturday)
 | Task | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
 | [Task 1] | [Person] | Next meeting | [Not Started/In Progress/Completed] |
