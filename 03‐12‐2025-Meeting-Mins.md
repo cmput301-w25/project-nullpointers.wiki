@@ -24,6 +24,13 @@
 * The updated project requirements
 * Assign what work we each should have done by Saturday
 * Let's really push on the rest of the User Stories
+
+**Things That Need To Be Done:**
+* Add the new user stories
+* Mood cards should show images 
+* Users need profile pictures
+* 
+
 ---
 
 ## ✅ **Decisions Made**
