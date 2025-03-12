@@ -29,7 +29,8 @@
 * Add the new user stories
 * Mood cards should show images 
 * Users need profile pictures
-* 
+
+* Fill PP# feedback form, everyone has to fill it out
 
 ---
 
