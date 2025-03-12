@@ -40,14 +40,23 @@
 ---
 
 ## ❓ **Questions for TA**
-1. TODO
+1. Public and Private moods: For all mood events, there is going to be a new field for public and private. Your queries must account for that.
+Your followers and such won't be seeing that.
+2. Offline behaviour: Snapshot listener helps with data persistence. 
+
 
 ---
 
 ## 🎯 Action Items By Next Meeting (Saturday)
 | Task | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
-| [Task 1] | [Person] | Next meeting | [Not Started/In Progress/Completed] |
-| [Task 2] | [Person] | Next meeting | [Not Started/In Progress/Completed] |
+| Add the new user story cards and sub requirements - Fill out PP3 feedback - Add the visibility for photos to the home feed UI | Hamidat | Next meeting | In Progress |
+| Mood history of the logged in user .java, and the .xml file. Fill out project part 3 feedback form | Arden | Next meeting | In Progress |
+| Comments. Fill out project part 3 feedback form | Ogua | Next meeting | In Progress |
+| Edit mood screen UI and .java. Fill out project part 3 feedback form | Salim | Next meeting | In Progress |
+| Add the field to the mood class for public and private. Fill out project part 3 feedback form | Shahab | Next meeting | In Progress |
+| Onboarding. Read coding standards, get the app running, go through our tests, CRC cards. Bring in questions. Join our GitHub | Mohammed | Next meeting | In Progress |
+
+
 
 ---
