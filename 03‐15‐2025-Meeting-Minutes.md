@@ -36,15 +36,19 @@
 ## ❓ **Questions for TA**
 * TBD 
 
+## ❓ **New Member Questions**
+* The toast on sign in, we should decrease
+* Some phones need to zoom in to see the map emojis
+
 ---
 
 ## 🎯 Action Items By Next Meeting (Saturday)
 | Task | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
 | | Hamidat | Next meeting | In progress |
-| | Arden | Next meeting | In Progress |
+| Make the xml. and java for the filtering | Arden | Next meeting | In Progress |
 | | Ogua | Next meeting | In Progress |
-| | Salim | Next meeting | In Progress |
+| Edit mood screen UI and .java. Fill out project part 3 feedback form | Salim | Next meeting | In Progress |
 | |Shahab | Next meeting | In Progress |
 | | Mohammed | Next meeting | In Progress |
 
