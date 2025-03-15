@@ -54,7 +54,7 @@ Your followers and such won't be seeing that.
 | Mood filtering of the logged in user .java, and the .xml file. Fill out project part 3 feedback form | Arden | Next meeting | In Progress |
 | Comments. Fill out project part 3 feedback form | Ogua | Next meeting | In Progress |
 | Edit mood screen UI and .java. Fill out project part 3 feedback form | Salim | Next meeting | In Progress |
-| Add the field to the mood class for public and private. Fill out project part 3 feedback form | Shahab | Next meeting | In Progress |
+| Add the field to the mood class for public and private. Fill out project part 3 feedback form | Shahab | Next meeting | Done |
 | Onboarding. Read coding standards, get the app running, go through our tests, CRC cards. Bring in questions. Join our GitHub | Mohammed | Next meeting | In Progress |
 
 
