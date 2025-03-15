@@ -28,8 +28,15 @@
 
 ---
 
-## ✅ **Decisions Made**
-* TODO
+## ✅ **Things done**
+Arden
+* Made the homepage filter mood xml
+Ogua
+Hamidat
+Salim
+Shahab
+Mohammed
+* Started on looking at delete moods
 
 ---
 
