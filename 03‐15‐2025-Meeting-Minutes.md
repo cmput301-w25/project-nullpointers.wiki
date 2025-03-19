@@ -3,7 +3,7 @@
 * **Date:** Saturday, 03-15-2025 
 * **Time:** 9:00am - 12:00pm
 * **Location/Platform:** Online
-* **Person taking minutes:** TBD
+* **Person taking minutes:** Hamidat
 ---
 
 ## 📝 **Attendance**
