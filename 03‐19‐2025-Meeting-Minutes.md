@@ -20,11 +20,13 @@
 ---
 
 ## 📌 **Agenda**
+* Re-assign tasks for the upcoming week
 * Follow up with task completion from last meeting
 * We need to make our weekly sprint plans
 * Go through user stories, update to see what we actually have left
-* Re-assign tasks for the upcoming week
-* If you haven't done it yet: fill PP# feedback form, everyone has to fill it out
+
+
+
 
 
 ---
@@ -38,11 +40,11 @@
 ## 🎯 Action Items By Next Meeting (Saturday)
 | Task | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
-| | Hamidat | Next meeting | In progress |
-| | Arden | Next meeting | In Progress |
-| | Ogua | Next meeting | In Progress |
-| | Salim | Next meeting | In Progress |
-| | Shahab | Next meeting | In Progress |
+| Writing and Fixing Tests | Hamidat | Next meeting | In progress |
+| Filtering Home Feed Moods | Arden | Next meeting | In Progress |
+| Adding Filtering to user's own profile | Ogua | Next meeting | In Progress |
+| Organize Mood Cards, Add emojis and colors, | Salim | Next meeting | In Progress |
+| (Android Test) Make Firebase Tests | Shahab | Next meeting | In Progress |
 | Subtasks for Offline stuff | Mohammed | Next meeting | In Progress |
 
 
