@@ -2,6 +2,30 @@ A breakdown of what we’ve been working on each week and who was assigned to wo
 We also have each user story assigned in our Project board, so you can check there as well for specifics.
 For more specifics for each week, please refer to our meeting mins on the side (also in our Wiki)
 
+## Week: March 17 – March 23, 2025  
+
+**Focus:**  
+- **Closing Up All Non-Offline User Stories**  
+  - For any user stories that don't relate to offline capabilities, closing them off
+- **Debugging The Delete Mood Feature**  
+
+**Key Assignments:**  
+- **Hamidat:**  
+  - Debug  
+
+- **Salim:**  
+  - Write tests for follow request functionality.  
+
+- **Arden:**  
+  - Implement the filtering. 
+
+- **Shahab:**  
+  - Improve backend logic for editing mood events.
+
+- **Ogua:**  
+  - Implement 
+
+---
 
 ## Week: March 08 – March 14, 2025  
 
