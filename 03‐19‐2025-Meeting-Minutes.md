@@ -1,8 +1,8 @@
 # Meeting Minutes
 
 * **Date:** Saturday, 03-19-2025 
-* **Time:** 9:00am - 12:00pm
-* **Location/Platform:** Online
+* **Time:** 5:00pm - 6:30pm
+* **Location/Platform:** In-person
 * **Person taking minutes:** Mohammed
 ---
 
