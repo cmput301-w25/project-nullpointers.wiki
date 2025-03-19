@@ -39,11 +39,11 @@
 | Task | Assigned To | Due Date | Status |
 |------|------------|----------|--------|
 | | Hamidat | Next meeting | In progress |
-| Make the xml. and java for the filtering | Arden | Next meeting | In Progress |
+| | Arden | Next meeting | In Progress |
 | | Ogua | Next meeting | In Progress |
-| Edit mood screen UI and .java. Fill out project part 3 feedback form | Salim | Next meeting | In Progress |
-| |Shahab | Next meeting | In Progress |
-| | Mohammed | Next meeting | In Progress |
+| | Salim | Next meeting | In Progress |
+| | Shahab | Next meeting | In Progress |
+| Subtasks for Offline stuff | Mohammed | Next meeting | In Progress |
 
 
 
