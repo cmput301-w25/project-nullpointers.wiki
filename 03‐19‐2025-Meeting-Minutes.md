@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 * **Date:** Saturday, 03-19-2025 
-* **Time:** 5:00pm - 6:30pm
+* **Time:** 5:00pm - 7:00pm
 * **Location/Platform:** In-person
 * **Person taking minutes:** Mohammed
 ---
@@ -32,9 +32,6 @@
 ## ❓ **Questions for TA**
 * TBD 
 
-## ❓ **New Member Questions**
-* The toast on sign in, we should decrease
-* Some phones need to zoom in to see the map emojis
 
 ---
 
