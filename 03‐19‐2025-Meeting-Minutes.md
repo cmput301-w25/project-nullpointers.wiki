@@ -50,7 +50,7 @@
 | Writing and Fixing Tests | Hamidat | Next meeting | In progress |
 | Filtering Home Feed Moods | Arden | Next meeting | In Progress |
 | Adding Filtering to user's own profile | Ogua | Next meeting | In Progress |
-| Organize Mood Cards, Add emojis and colors, | Salim | Next meeting | In Progress |
+| Organize Mood Cards, Add emojis and colors | Salim | Next meeting | In Progress |
 | (Android Test) Make Firebase Tests | Shahab | Next meeting | In Progress |
 | Subtasks for Offline stuff | Mohammed | Next meeting | In Progress |
 
