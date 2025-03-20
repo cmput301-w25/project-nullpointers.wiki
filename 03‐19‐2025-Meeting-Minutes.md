@@ -27,6 +27,12 @@
 
 
 
+---
+
+## ❓ **Feedback from TA**
+* Part 3: Everything fine but no tests
+* Need Intent testing for all user stories as well as UI Testing
+
 
 
 ---
