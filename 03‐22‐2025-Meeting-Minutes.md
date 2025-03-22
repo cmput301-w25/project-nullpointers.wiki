@@ -25,6 +25,7 @@
 * Mohammed: Added some unit tests, the offline changes already persist other. Add more unit tests.
 * Arden: Finished filtering the home feed, doing home feed sorting. Add the new moods to the filter as well, add sort by feature.
 * Hamidat: Added UI tests, continuing adding them for the rest of the user stories
+* Shahab: Added Unit test, shifting to work on UML diagram
 
 * Re-assign tasks for the upcoming week *
 
