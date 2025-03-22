@@ -20,7 +20,7 @@
 ---
 
 ## 📌 **Agenda**
-* Salim: Got the mood cards organized, needs to add the emojii symbols, private/public indicator, and the colours for the moods. Added a view more button. The only thing on the front of the card is the view more and comments button. Also add these moods: confusion, disgust, fear, happiness, sadness, shame, and surprise
+* Salim: Got the mood cards organized, needs to add the emojii symbols, private/public indicator, and the colours for the moods. Added a view more button. The only thing on the front of the card is the view more and comments button. Also add location to the view more.
 * Ogua: No updates on work, doing all the user's mood history filtering updates (update the xml and logic)
 * Mohammed: Added some unit tests, the offline changes already persist other. Add more unit tests.
 * Arden: Finished filtering the home feed, doing home feed sorting. Add the new moods to the filter as well, add sort by feature.
