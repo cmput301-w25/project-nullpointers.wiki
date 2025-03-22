@@ -27,6 +27,14 @@
 * Hamidat: Added UI tests, continuing adding them for the rest of the user stories
 * Shahab: Added Unit test, shifting to work on UML diagram
 
+## 📌 **End of Meeting Notes**
+* Salim: Almost done colors,moods,loc, etc stuff just having small bugs. 
+* Ogua: Made map icons, will grind this weekend.
+* Mohammed: Still working on his task assignment from before.
+* Arden: Adding a switch for ascending/descending order. Fixed date picker bug, finishing PR.
+* Hamidat: M.I.A.
+* Shahab: will push tests to develop soon. Also will begin UML soon.
+
 * Re-assign tasks for the upcoming week *
 
 ---
