@@ -35,7 +35,6 @@
 * Hamidat: M.I.A.
 * Shahab: will push tests to develop soon. Also will begin UML soon.
 
-* Re-assign tasks for the upcoming week *
 
 ---
 ## ❓ **Questions for TA**
