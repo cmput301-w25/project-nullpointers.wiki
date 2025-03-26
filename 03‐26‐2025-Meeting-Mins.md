@@ -10,7 +10,7 @@
 | Name     | Present (✅/❌) | Notes |
 |----------|---------------|-------|
 | Hamidat  | ✅           | N/A   |
-| Salim    | ❌           | N/A   |
+| Salim    | ✅           | N/A   |
 | Arden    | ✅           | N/A   |
 | Shahab   | ✅           | N/A   |
 | Ogua     | ✅           | N/A   |
