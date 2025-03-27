@@ -31,13 +31,16 @@ Todo:
 * Finish the UML - Shahab
 * Show mood history on the map - Ogua
 * Change all radio buttons and such for filters, should not have any purple. Also remove the change theme in settings and make the notification button - Hamidat
+* Update our README, sprint planning stuff on GitHub - Hamidat
 * Add any missing intent tests - Hamidat
 * Add comments to the source code files - Moh
 
 
 ---
 ## ❓ **Questions for TA**
-* TBD 
+* What should the demo be like?
+* Do we all need to speak?
+* Key features to display?
 
 ---
 
