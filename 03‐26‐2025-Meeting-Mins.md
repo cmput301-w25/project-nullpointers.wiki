@@ -25,7 +25,6 @@ THESE ALL NEED TO BE DONE BEFORE OUR SATURDAY MEETING
 Bug list (Also Todo):
 * MoodHistory -> Should not be able to select after current date, should be date range - Arden
 * Detach location -> Should not show the location on the view more card or the map. i.e. the detach location isn't actually detaching the location - Salim
-* Need to be able to add JUST a photo as the reason. Have if there is no reason but there is a photo, let the reason say "photo attached" - Hamidat
 
 Todo:
 * Add the private icon to the mood card (and to the view more diaglog) - Shahab
