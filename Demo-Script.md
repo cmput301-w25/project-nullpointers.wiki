@@ -6,11 +6,11 @@
 - Notice a post with **lots of likes**
   - Tap to view **comments**
 - Say: “All my friends are posting… time for me to post too!”
-- Create a **new post** with an image
 
 ---
 
 ### **Salim**
+- Create a **new post** with an image
 - Oh no, there’s a **typo** in the post
 - Edit the post:
   - Fix the typo
