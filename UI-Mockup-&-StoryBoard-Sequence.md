@@ -5,7 +5,7 @@ Please zoom in to read. It is all legible and clear.
 
 The primary UI screens
 
-![Updated Primary UI Screens](https://github.com/user-attachments/assets/d2e54f55-17f8-4b5c-a711-4be26fb25b45)
+![Updated Primary UI Screens](https://github.com/user-attachments/assets/45acef7d-d16a-436a-8cf0-c979ceef16e0)
 
-![Storyboard](https://github.com/user-attachments/assets/078336bf-3ae8-451a-b7f1-c053686c8717)
+![Storyboard](https://github.com/user-attachments/assets/b8769837-a6eb-47bd-864a-f7bcf5f22381)
 
