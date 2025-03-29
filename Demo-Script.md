@@ -1,0 +1,68 @@
+
+---
+
+### **Mohammed**
+- Open app as `demoUser`
+- Show **HomeFeed**  
+  - Mention you already have friends  
+  - Do a **complex filter** (e.g. filter by “angry” AND “today”)
+- Notice a post with **lots of likes**
+  - Tap to view **comments**
+- Say: “All my friends are posting… time for me to post too!”
+- Create a **new post** with an image
+
+---
+
+### **Salim**
+- Oh no, there’s a **typo** in the post
+- Edit the post:
+  - Fix the typo
+  - Set post visibility to **PRIVATE**
+- Go to **your mood history**
+  - Scroll through
+  - Do a **basic filter** for “happy”
+- Spot an **embarrassing mood**
+  - Delete it
+- Say: “You can also see your friends’ posts here too”
+
+---
+
+### **Arden**
+- Tap on one **friend’s profile**
+  - Open and view it
+  - Go back to the feed
+- Say: “Want to add more friends?”
+  - Go to **Following list**
+  - Send a **follow request** to a new user
+- Now check out **where your friends are posting from**
+  - Open the **map view** or geolocation view
+
+---
+
+### **Shahab**
+- Apply a **filter for ‘disgusted’** moods
+- Tap on one geolocated post
+  - Show the map, open the mood from there
+- Say: “It’s super cool to explore moods by emotion and location”
+
+---
+
+### **Ogua**
+- Now show the **WOW factor**
+- While you’re off the app, a friend request comes in for `guestUser`
+  - See the **push notification**
+- Tap the notif → opens the app
+- Accept the **friend request**
+  - Show you can now view their full profile
+
+---
+
+### **Hamidat**
+- Leave the app again
+- That new friend makes a **new post**
+- You get a **push notification** that they posted
+- Tap it → lands on **their profile**, shows the **new post**
+- Say: “Actually… not feeling this person anymore”
+  - Tap **Unfollow**
+
+---
