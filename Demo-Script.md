@@ -31,12 +31,12 @@
 - Say: “Want to add more friends?”
   - Go to **Following list**
   - Send a **follow request** to a new user
-- Now check out **where your friends are posting from**
-  - Open the **map view** or geolocation view
 
 ---
 
 ### **Shahab**
+- Now check out **where your friends are posting from**
+  - Open the **map view** or geolocation view
 - Apply a **filter for ‘disgusted’** moods
 - Tap on one geolocated post
   - Show the map, open the mood from there
