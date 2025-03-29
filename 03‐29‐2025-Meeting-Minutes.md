@@ -8,13 +8,6 @@
 
 ## 📝 **Attendance**
 | Name     | Present (✅/❌) | Notes |
-|----------|---------------|-------|
-| Hamidat  | ✅           | N/A   |
-| Salim    | ✅           | N/A   |
-| Arden    | ✅           | N/A   |
-| Shahab   | ✅           | N/A   |
-| Ogua     | ✅           | N/A   |
-| Mohammed | ✅           | N/A   |
 
 
 ---
