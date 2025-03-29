@@ -1,6 +1,3 @@
-
----
-
 ### **Mohammed**
 - Open app as `demoUser`
 - Show **HomeFeed**  
@@ -47,22 +44,23 @@
 
 ---
 
-### **Ogua**
+### **Ogua** && **Moe** -> Send the follow request and do the post 
 - Now show the **WOW factor**
 - While you’re off the app, a friend request comes in for `guestUser`
   - See the **push notification**
 - Tap the notif → opens the app
 - Accept the **friend request**
   - Show you can now view their full profile
-
----
-
-### **Hamidat**
 - Leave the app again
 - That new friend makes a **new post**
 - You get a **push notification** that they posted
 - Tap it → lands on **their profile**, shows the **new post**
+
+### **Hamidat** -> Arden take over laptop
 - Say: “Actually… not feeling this person anymore”
   - Tap **Unfollow**
-
+- Show the fun features
+- change profile pic
+- change status
+- logout
 ---
