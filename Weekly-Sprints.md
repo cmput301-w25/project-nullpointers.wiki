@@ -2,6 +2,42 @@ A breakdown of what we’ve been working on each week and who was assigned to wo
 We also have each user story assigned in our Project board, so you can check there as well for specifics.
 For more specifics for each week, please refer to our meeting mins on the side (also in our Wiki)
 
+
+## Week: March 24 – March 31, 2025  
+
+**Focus:**  
+- **Break Testing our app**  
+- **Last minute small debugs & final comments**  
+
+**Key Assignments:**  
+- **Hamidat:**  
+  - Change all radio buttons and such for filters, should not have any purple. Also remove the change theme in settings and make the notification button
+  - Add any missing intent tests
+
+- **Salim:**  
+  - Update our README, sprint planning stuff on GitHub  
+  - When you search for someone, if you follow them, you can't open the comments from there (the moods you can see) 
+
+- **Arden:**  
+  - Implement the filtering. 
+  - Should not be able to select after current date, should be date range.
+
+- **Shahab:**  
+  - Finish the UML
+  - Add the private icon to the mood card (and to the view more diaglog)
+
+- **Ogua:**  
+  - need to get a notification if someone I follow posts and you should be able to click the notification and go to their profile right off there
+  - Show mood history on the map
+  - Should not show the location on the view more card or the map. i.e. the detach location isn't actually detaching the location
+
+- **Mohammed:** 
+  - Add comments to the source code files
+
+---
+
+
+
 ## Week: March 17 – March 23, 2025  
 
 **Focus:**  
