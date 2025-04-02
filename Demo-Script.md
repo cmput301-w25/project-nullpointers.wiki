@@ -45,6 +45,7 @@
 ### **Shahab**
 - Now check out **where your friends are posting from** - VPN
   - Open the **map view** or geolocation view
+  - Location is set to Calofornia because we plan to be future fangg devs there
 - Apply a **filter for ‘angry’** moods
 - Tap on one geolocated post
   - Show the map, open the mood from there
