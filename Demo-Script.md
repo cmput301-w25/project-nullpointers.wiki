@@ -43,7 +43,7 @@
 ---
 
 ### **Shahab**
-- Now check out **where your friends are posting from**
+- Now check out **where your friends are posting from** - VPN
   - Open the **map view** or geolocation view
 - Apply a **filter for ‘angry’** moods
 - Tap on one geolocated post
