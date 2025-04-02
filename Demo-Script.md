@@ -5,6 +5,7 @@
   - Do a **complex filter** (e.g. filter by “happy” AND “the last 7 days”)
 - Notice a post with **lots of likes**
   - Tap to view **comments**
+- I wanna leave one too. "agreed"
 - Say: “All my friends are posting… time for me to post too!”
 
 ---
