@@ -37,7 +37,7 @@
 ### **Shahab**
 - Now check out **where your friends are posting from**
   - Open the **map view** or geolocation view
-- Apply a **filter for ‘disgusted’** moods
+- Apply a **filter for ‘angry’** moods
 - Tap on one geolocated post
   - Show the map, open the mood from there
 - Say: “It’s super cool to explore moods by emotion and location”
