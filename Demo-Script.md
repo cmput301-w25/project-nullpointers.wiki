@@ -20,7 +20,7 @@
   - Do a **basic filter** for “happy”
 - Spot an **embarrassing mood**
   - Delete it
-- Say: “You can also see your friends’ posts here too”
+- Say: “If you go back into your profile, You can also see your friends’ posts here too”
 
 ---
 
