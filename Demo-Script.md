@@ -44,7 +44,7 @@
 
 ---
 
-### **Ogua** && **Moe** -> Send the follow request and do the post 
+### **Ogua**
 - Now show the **WOW factor**
 - While you’re off the app, a friend request comes in for `guestUser`
   - See the **push notification**
