@@ -1,5 +1,12 @@
+### **Hamidat**
+- Team intro
+- Moodify (we'd like to pitch this to you, our investors)
+- Splash screen
+- Register, login. Then logout and say we'll be using a demo user.
+- login as `guestUser`
+
+
 ### **Mohammed**
-- Open app as `demoUser`
 - Show **HomeFeed**  
   - Mention you already have friends  
   - Do a **complex filter** (e.g. filter by “happy” AND “the last 7 days”)
