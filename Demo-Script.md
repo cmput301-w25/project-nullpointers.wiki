@@ -18,10 +18,10 @@
 - to prove the mood is really private, let’s go on another user and search myself up 
 - Go to **my own mood history**
   - Scroll through
-  - Do a **basic filter** for “disgusted”
+  - Do a **basic filter** for “confused”
 - Spot an **embarrassing mood**
   - Delete it
-- Say: “If you go back into your profile, You can also see your friends’ posts here too”
+- Say: “If i go back into my profile, You can also see my friends’ posts here too”
 
 ---
 
