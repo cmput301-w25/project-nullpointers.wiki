@@ -15,9 +15,10 @@
 - Edit the post:
   - Fix the typo
   - Set post visibility to **PRIVATE**
-- Go to **your mood history**
+- to prove the mood is really private, let’s go on another user and search myself up 
+- Go to **my own mood history**
   - Scroll through
-  - Do a **basic filter** for “happy”
+  - Do a **basic filter** for “disgusted”
 - Spot an **embarrassing mood**
   - Delete it
 - Say: “If you go back into your profile, You can also see your friends’ posts here too”
