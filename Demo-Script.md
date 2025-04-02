@@ -4,8 +4,7 @@
   - Mention you already have friends  
   - Do a **complex filter** (e.g. filter by “happy” AND “the last 7 days”)
 - Notice a post with **lots of likes**
-  - Tap to view **comments**
-- I wanna leave one too. "agreed"
+  - Tap to view **comments**. Say I agree, add a comment saying "agreed"
 - Say: “All my friends are posting… time for me to post too!”
 
 ---
