@@ -1,6 +1,8 @@
 ### **Hamidat**
 - Team intro
- Hi everyone! I'm Hamidat, and I’m excited to introduce you to Moodify – the social app that lets you express, track, and share your emotions in a safe, supportive space. 
+ Hi everyone! I'm Hamidat, and this is my group NullPointers. 
+SAY YOUR NAMES
+- I’m excited to introduce you to Moodify – the social app that lets you express, track, and share your emotions in a safe, supportive space. 
 
 
 - Splash screen
