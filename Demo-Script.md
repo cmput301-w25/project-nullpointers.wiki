@@ -1,6 +1,8 @@
 ### **Hamidat**
 - Team intro
-- Moodify (we'd like to pitch this to you, our investors)
+ Hi everyone! I'm Hamidat, and I’m excited to introduce you to Moodify – the social app that lets you express, track, and share your emotions in a safe, supportive space. 
+
+
 - Splash screen
 - Register, login. Then logout and say we'll be using a demo user.
 - login as `guestUser`
@@ -72,4 +74,9 @@
 - change profile pic
 - change status
 - logout
+
+Mental health apps are booming, with the market projected to surpass $17 billion by 2030. But most focus on therapy or meditation. Moodify carves a new niche: emotional expression and community support. It's wellness meets social connection — designed especially for Gen Z and young millennials.
+
+At the end of the day, we all want to feel seen, heard, and understood. Moodify isn’t just an app — it’s a movement toward emotional openness, mental wellness, and real connection. Let’s change the way we share how we feel — one mood at a time. Thank you.
+
 ---
